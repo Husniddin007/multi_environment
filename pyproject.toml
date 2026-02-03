@@ -1,0 +1,27 @@
+[project]
+name = "multi-environment"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Husniddin007",email = "goffarovxusniddin@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django (>=6.0.1,<7.0.0)",
+    "psycopg2-binary (==2.9.11)",
+    "gunicorn (==23.0.0)",
+    "python-decouple (>=3.8,<4.0)",
+    "django-redis (>=6.0.0,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+local = [
+    "pytest (>=9.0.2,<10.0.0)",
+    "django-debug-toolbar (>=6.2.0,<7.0.0)"
+]
